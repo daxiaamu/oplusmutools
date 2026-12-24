@@ -1,0 +1,61 @@
+name: Sync latest root APKs
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-root-apks
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Test APK selection and validation
+        run: python3 -m unittest discover -s scripts -p 'test_sync_root_apks.py' -v
+
+      - name: Download official release APKs and generate CDN links
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/sync_root_apks.py
+
+      - name: Commit updated APKs and README
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- Server/README.md Server/latest.json \
+            Server/kernelsu Server/bakasu Server/apatch \
+            Server/magisk Server/sukisu-ultra Server/kernelsunext
+
+          if git diff --cached --quiet; then
+            echo "All six projects are already current."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --cached --stat
+          git commit -m "chore: sync latest release root APKs"
+
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            git pull --rebase origin main
+          done
+          echo "Failed to push after three attempts."
+          exit 1
