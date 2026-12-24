@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "repository": "daxiaamu/oplusmutools",
+  "projects": [
+    {
+      "name": "KernelSU",
+      "repository": "tiann/KernelSU",
+      "tag": "v3.3.2",
+      "release_url": "https://github.com/tiann/KernelSU/releases/tag/v3.3.2",
+      "release_published_at": "2026-12-12T11:05:56Z",
+      "asset_id": 869780169,
+      "asset_updated_at": "2026-12-12T11:17:08Z",
+      "filename": "KernelSU_v3.3.2_32767-release.apk",
+      "path": "Server/kernelsu/KernelSU_v3.3.2_32767-release.apk",
+      "size": 14877611,
+      "sha256": "6ec8cf9be90b88328e9298702b43be42c1d12f8843c34dddf8de6bee38115790",
+      "abis": [
+        "arm64-v8a",
+        "riscv64",
+        "x86_64"
+      ],
+      "upstream_url": "https://github.com/tiann/KernelSU/releases/download/v3.3.2/KernelSU_v3.3.2_32767-release.apk"
+    },
+    {
+      "name": "BakaSU",
+      "repository": "Baka-SU/BakaSU",
+      "tag": "v1.0.0",
+      "release_url": "https://github.com/Baka-SU/BakaSU/releases/tag/v1.0.0",
+      "release_published_at": "2026-12-19T15:24:29Z",
+      "asset_id": 906506056,
+      "asset_updated_at": "2026-12-19T15:24:28Z",
+      "filename": "BakaSU_v1.0.0_35341-arm64-v8a-release.apk",
+      "path": "Server/bakasu/BakaSU_v1.0.0_35341-arm64-v8a-release.apk",
+      "size": 11162056,
+      "sha256": "5c6bcda2f965bdefbdbb80ed4e9ebe0999c8619985beef4aee1c37bc4932a8da",
+      "abis": [
+        "arm64-v8a"
+      ],
+      "upstream_url": "https://github.com/Baka-SU/BakaSU/releases/download/v1.0.0/BakaSU_v1.0.0_35341-arm64-v8a-release.apk"
+    },
+    {
+      "name": "APatch",
+      "repository": "bmax121/APatch",
+      "tag": "11307",
+      "release_url": "https://github.com/bmax121/APatch/releases/tag/11307",
+      "release_published_at": "2026-12-09T19:33:42Z",
+      "asset_id": 856919917,
+      "asset_updated_at": "2026-12-09T19:33:44Z",
+      "filename": "APatch_11307_6ccd02f_HEAD-release-signed.apk",
+      "path": "Server/apatch/APatch_11307_6ccd02f_HEAD-release-signed.apk",
+      "size": 7415690,
+      "sha256": "ebe74d0c404d438bae4a3195708463ec70e9e4e54450b51a991cc9e735e57be5",
+      "abis": [
+        "arm64-v8a"
+      ],
+      "upstream_url": "https://github.com/bmax121/APatch/releases/download/11307/APatch_11307_6ccd02f_HEAD-release-signed.apk"
+    },
+    {
+      "name": "Magisk",
+      "repository": "topjohnwu/Magisk",
+      "tag": "v31.1",
+      "release_url": "https://github.com/topjohnwu/Magisk/releases/tag/v31.1",
+      "release_published_at": "2026-10-25T02:03:45Z",
+      "asset_id": 673844395,
+      "asset_updated_at": "2026-10-25T02:02:30Z",
+      "filename": "Magisk-v31.1.apk",
+      "path": "Server/magisk/Magisk-v31.1.apk",
+      "size": 10679283,
+      "sha256": "89cefac0a318afa39fb3880c45c87b036c05bc1ebf02a7a715b7f8d7c26ac6e7",
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "upstream_url": "https://github.com/topjohnwu/Magisk/releases/download/v31.1/Magisk-v31.1.apk"
+    },
+    {
+      "name": "SukiSU-Nova",
+      "repository": "SukiSU-Nova/SukiSU-Nova",
+      "tag": "v3.0.0",
+      "release_url": "https://github.com/SukiSU-Nova/SukiSU-Nova/releases/tag/v3.0.0",
+      "release_published_at": "2026-11-15T17:07:46Z",
+      "asset_id": 759473083,
+      "asset_updated_at": "2026-11-17T14:56:54Z",
+      "filename": "SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk",
+      "path": "Server/sukisu-ultra/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk",
+      "size": 12016450,
+      "sha256": "1202adb835a64d8b3df703da7884a2966f8728c131cffb29fb5f48d31d81ac85",
+      "abis": [
+        "arm64-v8a"
+      ],
+      "upstream_url": "https://github.com/SukiSU-Nova/SukiSU-Nova/releases/download/v3.0.0/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk"
+    },
+    {
+      "name": "KernelSU-Next",
+      "repository": "KernelSU-Next/KernelSU-Next",
+      "tag": "v3.4.2",
+      "release_url": "https://github.com/KernelSU-Next/KernelSU-Next/releases/tag/v3.4.2",
+      "release_published_at": "2026-10-13T22:00:10Z",
+      "asset_id": 638398908,
+      "asset_updated_at": "2026-10-13T22:12:52Z",
+      "filename": "KernelSU_Next_v3.4.2_33355-release.apk",
+      "path": "Server/kernelsunext/KernelSU_Next_v3.4.2_33355-release.apk",
+      "size": 16682167,
+      "sha256": "774a5511f7034a4930e881114e202319cbdc34c5aaaa5c7c6b6d2902364e4c58",
+      "abis": [
+        "arm64-v8a",
+        "riscv64",
+        "x86_64"
+      ],
+      "upstream_url": "https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.4.2/KernelSU_Next_v3.4.2_33355-release.apk"
+    }
+  ]
+}
