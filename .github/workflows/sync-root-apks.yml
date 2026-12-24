@@ -39,7 +39,7 @@ jobs:
           set -euo pipefail
           git add -- Server/README.md Server/latest.json \
             Server/kernelsu Server/bakasu Server/apatch \
-            Server/magisk Server/sukisu-ultra Server/kernelsunext
+            Server/magisk Server/sukisu-nova Server/kernelsunext
 
           if git diff --cached --quiet; then
             echo "All six projects are already current."

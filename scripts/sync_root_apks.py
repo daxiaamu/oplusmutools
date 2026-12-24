@@ -30,7 +30,7 @@ PROJECTS = (
     Project("BakaSU", "Baka-SU/BakaSU", "bakasu"),
     Project("APatch", "bmax121/APatch", "apatch"),
     Project("Magisk", "topjohnwu/Magisk", "magisk"),
-    Project("SukiSU-Nova", "SukiSU-Nova/SukiSU-Nova", "sukisu-ultra"),
+    Project("SukiSU-Nova", "SukiSU-Nova/SukiSU-Nova", "sukisu-nova"),
     Project("KernelSU-Next", "KernelSU-Next/KernelSU-Next", "kernelsunext"),
 )
 ARM64 = re.compile(r"(?:^|[-_.])(arm64(?:-v8a)?|aarch64)(?:[-_.]|$)", re.I)
@@ -182,7 +182,7 @@ def render_readme(repository: str, records: list[dict]) -> str:
                       "| 下载线路 | 地址 |", "| --- | --- |"])
         for label, url in links(repository, record["path"], record["size"]):
             lines.append("| {} | [下载]({}) |".format(label, url))
-    lines.extend(["", "SukiSU-Nova（原 SukiSU Ultra）沿用 `Server/sukisu-ultra` 目录。", ""])
+    lines.extend(["", "SukiSU-Nova（原 SukiSU Ultra）现使用 `Server/sukisu-nova` 目录。", ""])
     return "\n".join(lines)
 
 

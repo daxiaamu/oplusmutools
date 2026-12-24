@@ -76,16 +76,16 @@
 ## SukiSU-Nova
 
 - 官方发布：[v3.0.0](https://github.com/SukiSU-Nova/SukiSU-Nova/releases/tag/v3.0.0)
-- 仓库文件：[`Server/sukisu-ultra/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk`](../Server/sukisu-ultra/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk)
+- 仓库文件：[`Server/sukisu-nova/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk`](../Server/sukisu-nova/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk)
 - 架构：arm64-v8a 专用包
 - SHA-256：`1202adb835a64d8b3df703da7884a2966f8728c131cffb29fb5f48d31d81ac85`
 
 | 下载线路 | 地址 |
 | --- | --- |
-| GitHub Raw | [下载](https://raw.githubusercontent.com/daxiaamu/oplusmutools/main/Server/sukisu-ultra/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk) |
-| gh-proxy | [下载](https://gh-proxy.com/https://raw.githubusercontent.com/daxiaamu/oplusmutools/main/Server/sukisu-ultra/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk) |
-| ghproxy.net | [下载](https://ghproxy.net/https://raw.githubusercontent.com/daxiaamu/oplusmutools/main/Server/sukisu-ultra/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk) |
-| jsDelivr | [下载](https://cdn.jsdelivr.net/gh/daxiaamu/oplusmutools@main/Server/sukisu-ultra/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk) |
+| GitHub Raw | [下载](https://raw.githubusercontent.com/daxiaamu/oplusmutools/main/Server/sukisu-nova/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk) |
+| gh-proxy | [下载](https://gh-proxy.com/https://raw.githubusercontent.com/daxiaamu/oplusmutools/main/Server/sukisu-nova/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk) |
+| ghproxy.net | [下载](https://ghproxy.net/https://raw.githubusercontent.com/daxiaamu/oplusmutools/main/Server/sukisu-nova/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk) |
+| jsDelivr | [下载](https://cdn.jsdelivr.net/gh/daxiaamu/oplusmutools@main/Server/sukisu-nova/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk) |
 
 ## KernelSU-Next
 
@@ -101,4 +101,4 @@
 | ghproxy.net | [下载](https://ghproxy.net/https://raw.githubusercontent.com/daxiaamu/oplusmutools/main/Server/kernelsunext/KernelSU_Next_v3.4.2_33355-release.apk) |
 | jsDelivr | [下载](https://cdn.jsdelivr.net/gh/daxiaamu/oplusmutools@main/Server/kernelsunext/KernelSU_Next_v3.4.2_33355-release.apk) |
 
-SukiSU-Nova（原 SukiSU Ultra）沿用 `Server/sukisu-ultra` 目录。
+SukiSU-Nova（原 SukiSU Ultra）现使用 `Server/sukisu-nova` 目录。

@@ -84,7 +84,7 @@
       "asset_id": 759473083,
       "asset_updated_at": "2026-11-17T14:56:54Z",
       "filename": "SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk",
-      "path": "Server/sukisu-ultra/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk",
+      "path": "Server/sukisu-nova/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk",
       "size": 12016450,
       "sha256": "1202adb835a64d8b3df703da7884a2966f8728c131cffb29fb5f48d31d81ac85",
       "abis": [
