@@ -95,21 +95,21 @@
     {
       "name": "KernelSU-Next",
       "repository": "KernelSU-Next/KernelSU-Next",
-      "tag": "v3.4.2",
-      "release_url": "https://github.com/KernelSU-Next/KernelSU-Next/releases/tag/v3.4.2",
-      "release_published_at": "2026-10-13T22:00:10Z",
-      "asset_id": 638398908,
-      "asset_updated_at": "2026-10-13T22:12:52Z",
-      "filename": "KernelSU_Next_v3.4.2_33355-release.apk",
-      "path": "Server/kernelsunext/KernelSU_Next_v3.4.2_33355-release.apk",
-      "size": 16682167,
-      "sha256": "774a5511f7034a4930e881114e202319cbdc34c5aaaa5c7c6b6d2902364e4c58",
+      "tag": "v3.5.0",
+      "release_url": "https://github.com/KernelSU-Next/KernelSU-Next/releases/tag/v3.5.0",
+      "release_published_at": "2026-12-31T16:34:00Z",
+      "asset_id": 979136012,
+      "asset_updated_at": "2026-12-31T16:47:09Z",
+      "filename": "KernelSU_Next_v3.5.0_33808-release.apk",
+      "path": "Server/kernelsunext/KernelSU_Next_v3.5.0_33808-release.apk",
+      "size": 18386653,
+      "sha256": "ae396d421dc4c27dfa4d3947cf78c4f3e38587fc65f52d2a7d0179c618354b50",
       "abis": [
         "arm64-v8a",
         "riscv64",
         "x86_64"
       ],
-      "upstream_url": "https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.4.2/KernelSU_Next_v3.4.2_33355-release.apk"
+      "upstream_url": "https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.5.0/KernelSU_Next_v3.5.0_33808-release.apk"
     }
   ]
 }

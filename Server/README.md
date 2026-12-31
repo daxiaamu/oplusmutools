@@ -15,7 +15,7 @@
 | APatch | [11307](https://github.com/bmax121/APatch/releases/tag/11307) | `APatch_11307_6ccd02f_HEAD-release-signed.apk` | 7.07 MiB |
 | Magisk | [v31.1](https://github.com/topjohnwu/Magisk/releases/tag/v31.1) | `Magisk-v31.1.apk` | 10.18 MiB |
 | SukiSU-Nova | [v3.0.0](https://github.com/SukiSU-Nova/SukiSU-Nova/releases/tag/v3.0.0) | `SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk` | 11.46 MiB |
-| KernelSU-Next | [v3.4.2](https://github.com/KernelSU-Next/KernelSU-Next/releases/tag/v3.4.2) | `KernelSU_Next_v3.4.2_33355-release.apk` | 15.91 MiB |
+| KernelSU-Next | [v3.5.0](https://github.com/KernelSU-Next/KernelSU-Next/releases/tag/v3.5.0) | `KernelSU_Next_v3.5.0_33808-release.apk` | 17.53 MiB |
 
 ## KernelSU
 
@@ -89,16 +89,16 @@
 
 ## KernelSU-Next
 
-- 官方发布：[v3.4.2](https://github.com/KernelSU-Next/KernelSU-Next/releases/tag/v3.4.2)
-- 仓库文件：[`Server/kernelsunext/KernelSU_Next_v3.4.2_33355-release.apk`](../Server/kernelsunext/KernelSU_Next_v3.4.2_33355-release.apk)
+- 官方发布：[v3.5.0](https://github.com/KernelSU-Next/KernelSU-Next/releases/tag/v3.5.0)
+- 仓库文件：[`Server/kernelsunext/KernelSU_Next_v3.5.0_33808-release.apk`](../Server/kernelsunext/KernelSU_Next_v3.5.0_33808-release.apk)
 - 架构：通用包，包含 arm64-v8a
-- SHA-256：`774a5511f7034a4930e881114e202319cbdc34c5aaaa5c7c6b6d2902364e4c58`
+- SHA-256：`ae396d421dc4c27dfa4d3947cf78c4f3e38587fc65f52d2a7d0179c618354b50`
 
 | 下载线路 | 地址 |
 | --- | --- |
-| GitHub Raw | [下载](https://raw.githubusercontent.com/daxiaamu/oplusmutools/main/Server/kernelsunext/KernelSU_Next_v3.4.2_33355-release.apk) |
-| gh-proxy | [下载](https://gh-proxy.com/https://raw.githubusercontent.com/daxiaamu/oplusmutools/main/Server/kernelsunext/KernelSU_Next_v3.4.2_33355-release.apk) |
-| ghproxy.net | [下载](https://ghproxy.net/https://raw.githubusercontent.com/daxiaamu/oplusmutools/main/Server/kernelsunext/KernelSU_Next_v3.4.2_33355-release.apk) |
-| jsDelivr | [下载](https://cdn.jsdelivr.net/gh/daxiaamu/oplusmutools@main/Server/kernelsunext/KernelSU_Next_v3.4.2_33355-release.apk) |
+| GitHub Raw | [下载](https://raw.githubusercontent.com/daxiaamu/oplusmutools/main/Server/kernelsunext/KernelSU_Next_v3.5.0_33808-release.apk) |
+| gh-proxy | [下载](https://gh-proxy.com/https://raw.githubusercontent.com/daxiaamu/oplusmutools/main/Server/kernelsunext/KernelSU_Next_v3.5.0_33808-release.apk) |
+| ghproxy.net | [下载](https://ghproxy.net/https://raw.githubusercontent.com/daxiaamu/oplusmutools/main/Server/kernelsunext/KernelSU_Next_v3.5.0_33808-release.apk) |
+| jsDelivr | [下载](https://cdn.jsdelivr.net/gh/daxiaamu/oplusmutools@main/Server/kernelsunext/KernelSU_Next_v3.5.0_33808-release.apk) |
 
 SukiSU-Nova（原 SukiSU Ultra）现使用 `Server/sukisu-nova` 目录。
